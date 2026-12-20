@@ -10,7 +10,7 @@
 
 ## What the project does
 
-This study explores mathematics grades using five charts. A linear regression model estimates final grades, and a classifier will identify grades below 10 out of 20. The analysis examines prediction errors and discuss the limits of applying these results to other schools.
+This study explores mathematics grades using five charts. A linear regression model estimates final grades, and logistic regression flags grades below 10 out of 20. The analysis examines prediction errors and discusses the limits of applying these results to other schools.
 
 ## How to install and run
 
@@ -50,6 +50,10 @@ All five charts use the same 316 training rows. The other 79 rows are reserved f
 
 On the 79 test rows, carrying G2 forward had the lowest mean absolute error (1.025 points). Linear regression improved on the training median (1.206 versus 3.367 points), but its error was about 0.18 points higher than using G2 alone. Two raw predictions fell outside the 0–20 grade range. Both were kept in the evaluation.
 
+### Identifying grades below 10
+
+Logistic regression correctly classified 73 of 79 test rows (92.4% accuracy). It flagged 23 of the 26 students below 10 and missed 3. Three other students were flagged incorrectly. Precision, recall and F1 were each 88.5%. The G2 rule caught the same number of low grades but produced five false alarms. The improvement amounts to two fewer false alarms on this split, so it needs confirmation on more data.
+
 ## Data
 
 The notebook downloads the archive from UCI into memory and reads only `student-mat.csv`. An internet connection is required.
@@ -73,7 +77,7 @@ Talha Kılınçaslan (@TalhaKilincaslan) is the sole student responsible for dat
 | SE307 course templates | Notebook and README structure |
 | NumPy, pandas, Matplotlib, seaborn, scikit-learn | Notebook setup for analysis and modelling |
 | ipykernel | Local Jupyter kernel |
-| OpenAI Codex | Project planning, local environment setup, README and notebook drafts, data checks, train/test split, five charts, regression, interpretation and tests |
+| OpenAI Codex | Project planning, local environment setup, README and notebook drafts, data checks, train/test split, five charts, regression, classification, interpretation and tests |
 
 ## Presentation video
 
