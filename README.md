@@ -10,7 +10,7 @@
 
 ## What the project does
 
-This study will explore mathematics grades using five charts. A regression model will estimate final grades, and a classifier will identify grades below 10 out of 20. The analysis will examine prediction errors and discuss the limits of applying these results to other schools.
+This study explores mathematics grades using five charts. A regression model will estimate final grades, and a classifier will identify grades below 10 out of 20. The analysis will examine prediction errors and discuss the limits of applying these results to other schools.
 
 ## How to install and run
 
@@ -36,6 +36,16 @@ Open the notebook from GitHub or upload the file to Colab. Restart the runtime a
 
 The mathematics file contains 395 rows and 33 columns, with no missing values or exact duplicate rows. Final grades range from 0 to 20. Of the 395 grades, 130 (32.9%) are below 10 and 265 (67.1%) are at least 10. The 38 zero grades are included in these counts.
 
+All five charts use the same 316 training rows. The other 79 rows are reserved for model evaluation.
+
+| Training data | Finding |
+|---|---|
+| Final grades | The most frequent grade was 10 (46 students). |
+| Weekly study time | The median was 12 for 5–10 hours and 11 for over 10 hours. The distributions overlap. |
+| Past failures | 63 of 250 students with no past failures scored below 10, compared with 20 of 40 with one failure. |
+| Absences | The linear correlation with the final grade was weak (r = 0.041). |
+| Second-period grades | For 275 of 316 students, the final grade differed from the second-period grade by at most one point. |
+
 ## Data
 
 The notebook downloads the archive from UCI into memory and reads only `student-mat.csv`. An internet connection is required.
@@ -59,7 +69,7 @@ Talha Kılınçaslan (@TalhaKilincaslan) is the sole student responsible for dat
 | SE307 course templates | Notebook and README structure |
 | NumPy, pandas, Matplotlib, seaborn, scikit-learn | Notebook setup for analysis and modelling |
 | ipykernel | Local Jupyter kernel |
-| OpenAI Codex | Project planning, local environment setup, README and notebook drafts, data loading and initial checks |
+| OpenAI Codex | Project planning, local environment setup, README and notebook drafts, data checks, train/test split, five charts, interpretation and tests |
 
 ## Presentation video
 
