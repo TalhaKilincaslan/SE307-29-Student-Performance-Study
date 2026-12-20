@@ -1,0 +1,66 @@
+# Student Performance Data Study
+
+**SE307 Programming with Python · Fall 2026–27 · SE307-29 · Individual**
+
+## Members
+
+| Name | Student no. | GitHub username |
+|---|---|---|
+| Talha Kılınçaslan | 230201040 | @TalhaKilincaslan |
+
+## What the project does
+
+This study will explore mathematics grades using five charts. A regression model will estimate final grades, and a classifier will identify grades below 10 out of 20. The analysis will examine prediction errors and discuss the limits of applying these results to other schools.
+
+## How to install and run
+
+### VS Code on Windows
+
+Install Python 3.13 and the Microsoft Python and Jupyter extensions in VS Code. For a fresh checkout, run these commands in PowerShell.
+
+```powershell
+git clone https://github.com/TalhaKilincaslan/SE307-29-Student-Performance-Study.git
+cd SE307-29-Student-Performance-Study
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+code .
+```
+
+Open [the notebook](notebooks/project.ipynb). Choose **Select Kernel → Python Environments → .venv** and click **Run All**.
+
+### Google Colab
+
+Open the notebook from GitHub or upload the file to Colab. Restart the runtime and run all cells.
+
+## Example output
+
+The mathematics file contains 395 rows and 33 columns, with no missing values or exact duplicate rows. Final grades range from 0 to 20. Of the 395 grades, 130 (32.9%) are below 10 and 265 (67.1%) are at least 10. The 38 zero grades are included in these counts.
+
+## Data
+
+The notebook downloads the archive from UCI into memory and reads only `student-mat.csv`. An internet connection is required.
+
+Cortez, P. (2008). [Student Performance](https://doi.org/10.24432/C5TG7T). UCI Machine Learning Repository. Mathematics subset, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Folder structure
+
+- `notebooks/project.ipynb` — analysis and report based on the course template
+- `requirements.txt` — Python dependencies for local development
+- `README.md` — project overview, setup instructions and presentation link
+
+## Who did what
+
+Talha Kılınçaslan (@TalhaKilincaslan) is the sole student responsible for data analysis, modelling, documentation and presentation.
+
+## External code, libraries and AI tools
+
+| Tool | Purpose |
+|---|---|
+| SE307 course templates | Notebook and README structure |
+| NumPy, pandas, Matplotlib, seaborn, scikit-learn | Notebook setup for analysis and modelling |
+| ipykernel | Local Jupyter kernel |
+| OpenAI Codex | Project planning, local environment setup, README and notebook drafts, data loading and initial checks |
+
+## Presentation video
+
+Google Drive link pending.
