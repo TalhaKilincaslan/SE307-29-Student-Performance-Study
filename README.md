@@ -10,7 +10,7 @@
 
 ## What the project does
 
-This study explores mathematics grades using five charts. A regression model will estimate final grades, and a classifier will identify grades below 10 out of 20. The analysis will examine prediction errors and discuss the limits of applying these results to other schools.
+This study explores mathematics grades using five charts. A linear regression model estimates final grades, and a classifier will identify grades below 10 out of 20. The analysis examines prediction errors and discuss the limits of applying these results to other schools.
 
 ## How to install and run
 
@@ -46,6 +46,10 @@ All five charts use the same 316 training rows. The other 79 rows are reserved f
 | Absences | The linear correlation with the final grade was weak (r = 0.041). |
 | Second-period grades | For 275 of 316 students, the final grade differed from the second-period grade by at most one point. |
 
+### Predicting the final grade
+
+On the 79 test rows, carrying G2 forward had the lowest mean absolute error (1.025 points). Linear regression improved on the training median (1.206 versus 3.367 points), but its error was about 0.18 points higher than using G2 alone. Two raw predictions fell outside the 0–20 grade range. Both were kept in the evaluation.
+
 ## Data
 
 The notebook downloads the archive from UCI into memory and reads only `student-mat.csv`. An internet connection is required.
@@ -69,7 +73,7 @@ Talha Kılınçaslan (@TalhaKilincaslan) is the sole student responsible for dat
 | SE307 course templates | Notebook and README structure |
 | NumPy, pandas, Matplotlib, seaborn, scikit-learn | Notebook setup for analysis and modelling |
 | ipykernel | Local Jupyter kernel |
-| OpenAI Codex | Project planning, local environment setup, README and notebook drafts, data checks, train/test split, five charts, interpretation and tests |
+| OpenAI Codex | Project planning, local environment setup, README and notebook drafts, data checks, train/test split, five charts, regression, interpretation and tests |
 
 ## Presentation video
 
